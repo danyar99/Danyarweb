@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DKD Art Club</title>
+  <link rel="stylesheet" href="product.css">
+  <!-- Google Icons Link -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0">
+
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      
+      <a href="engilsh.html"> <img id="q" src="images/ddk.png" alt="DKD Logo" height="100px">
+      </a>
+      
+      <ul class="menu-links">
+        <li><a href="engilsh.html">Home</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li class="language-item">
+          <a href="babat.html">
+            <span class="material-symbols-outlined">language</span>
+            Kurdish
+          </a>
+        </li>
+        <li><a href="loginE.html">Sign In</a></li>
+        <li class="join-btn"><a href="contactE.html">Contact Us</a></li>
+        <span id="close-menu-btn" class="material-symbols-outlined">close</span>
+      </ul>
+      <span id="hamburger-btn" class="material-symbols-outlined">menu</span>
+    </nav>
+  </header>
+  <div style="margin: 10px;">
+  <aside class="left" style="border-style:solid"><h1 style="text-align: center;">Drowing</h1> <img src="images/mona.jpg" alt="" width="50%" style="margin-left: 100px ; margin-top: 20px;" ><p style="margin: 31px;">The Mona Lisa is a famous painting by Leonardo da Vinci, an Italian artist from the Renaissance period. It is a portrait of a woman, who is believed to be Lisa del Giocondo, the wife of a wealthy Florentine merchant. The painting is known for its realistic and expressive style, as well as the mysterious smile of the woman.</p></aside>
+  <article class="med" style="border-style:solid"><h1 style="text-align: center;">Music</h1><img src="images/emi.jpg" alt="" width="50%" style="margin-left: 100px ; margin-top: 20px;" ><p style="margin: 31px;">Eminem is an American rapper who is often regarded as one of the greatest rappers of all time. He is known for his controversial and influential lyrics, as well as his success in breaking racial barriers for white rappers. He has won 15 Grammy Awards, an Academy Award, and has sold over 220 million records worldwide12</p></article>
+  <article class="mid" style="border-style:solid"><h1 style="text-align: center;">Cinema</h1><img src="images/fath.jpg" alt="" width="50%" style="margin-left: 100px ; margin-top: 20px;" ><p style="margin: 31px;">The Godfather is a series of three American crime films directed by Francis Ford Coppola, based on the novel of the same name by Mario Puzo. The films follow the rise and fall of the Corleone family, a powerful mafia clan in New York. The first film, released in 1972, is widely considered to be one of the greatest and most influential films of all time. </p></article>
+  <aside class="right" style="border-style:solid"><h1 style="text-align: center;">Theater</h1><img src="images/char.jpg" alt="" width="50%" style="margin-left: 100px ; margin-top: 20px;" ><p style="margin: 31px;">Charlie Chaplin was an English comic actor, filmmaker, and composer who rose to fame in the era of silent film. He became a worldwide icon through his screen persona, the Tramp, and is considered one of the film industry’s most important figures1</p></aside>
+  <br><br><br><hr><br><br>
+  <aside class="left1" style="border-style:solid"><h1 style="text-align: center;">Drowing</h1> <img src="images/van.png" alt="" width="50%" style="margin-left: 100px ; margin-top: 20px;" ><p style="margin: 31px;">Road in Etten is one of his most famous drawings. It depicts a rural landscape with a path winding through the fields, evoking the quiet stillness of Dutch countryside.</p></aside>
+  <article class="med1" style="border-style:solid"><h1 style="text-align: center;">Music</h1><img src="images/Mazhari_Xalq.jpg" alt="" width="50%" style="margin-left: 100px ; margin-top: 20px;" ><p style="margin: 31px;">Mazhar Xalqi (also known as Mazhar Khaleqi) is a Kurdish singer from Kurdistan region, who is famous for his folklore Kurdish music 12. He was born on September 9, 1938 1. Currently, he resides in the United Kingdom 2. You can listen to some of his popular tracks on YouTube 3.</p></article>
+  <article class="mid1" style="border-style:solid"><h1 style="text-align: center;">Cinema</h1><img src="images/int.jpg" alt="" width="50%" style="margin-left: 100px ; margin-top: 20px;" ><p style="margin: 31px;">Interstellar is a 2014 epic science fiction film directed by Christopher Nolan and starring Matthew McConaughey, Anne Hathaway, Jessica Chastain, Bill Irwin, Ellen Burstyn, Michael Caine, and Matt Damon 1. The movie is set in a dystopian future where humanity is facing extinction following a global famine caused by ecocide </p></article>
+  <aside class="right1" style="border-style:solid"><h1 style="text-align: center;">Theater</h1><img src="images/mrben.jpg" alt="" width="50%" style="margin-left: 100px ; margin-top: 20px;" ><p style="margin: 31px;">Mr. Bean is a British sitcom created by Rowan Atkinson and Richard Curtis, produced by Tiger Aspect and starring Atkinson as the eponymous title character 12. The show consists of 15 episodes that were co-written by Atkinson alongside Curtis and Robin Driscoll; the pilot was co-written by Ben Elton 1. </p></aside>
+  </div>
+  
+  
+  <script>
+    const header = document.querySelector("header");
+    const hamburgerBtn = document.querySelector("#hamburger-btn");
+    const closeMenuBtn = document.querySelector("#close-menu-btn");
+
+    hamburgerBtn.addEventListener("click", () => header.classList.toggle("show-mobile-menu"));
+    closeMenuBtn.addEventListener("click", () => hamburgerBtn.click());
+  </script>
+</body>
+</html>

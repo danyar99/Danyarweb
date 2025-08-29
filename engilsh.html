@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DKD Art Club</title>
+    <link rel="stylesheet" href="kurdish.css">
+    <!-- Google Icons Link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0">
+  
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+      <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  </head>
+<body>
+  <header>
+    <nav class="navbar">
+      
+        <a href="engilsh.html"> <img id="q" src="images/ddk.png" alt="Fiverr Logo" height="100px">
+        </a>
+      
+      <ul class="menu-links">
+        <li><a href="engilsh.html">Home</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li class="language-item">
+          <a href="kurdish.html">
+            <span class="material-symbols-outlined">language</span>
+            Kurdish
+          </a>
+        </li>
+        <li><a href="loginE.html">Sign In</a></li>
+        <li class="join-btn"><a href="contactE.html">Contact Us</a></li>
+        <span id="close-menu-btn" class="material-symbols-outlined">close</span>
+      </ul>
+      <span id="hamburger-btn" class="material-symbols-outlined">menu</span>
+    </nav>
+  </header>
+
+  <section class="hero-section">
+    <div class="content">
+      <pre                                  >                     <img src="images/ddk.png" alt="" style="width: 30%"></pre>
+      <h1 style="font-size:46px;">WELCOME TO <b style="color: #e1b571;">"D<b style="color: aliceblue;">K</b>D"</b> ART CLUB</h1>
+      <form action="#" class="search-form">
+        <input type="text" placeholder="Search for your favorite art..." required>
+        <button class="material-symbols-outlined" type="sumbit">search</button>
+      </form>
+      <div class="popular-tags">
+        Popular:
+        <ul class="tags">
+          <li><a href="comingsoonE.html">Drowing</a></li>
+          <li><a href="comingsoonE.html">Music</a></li>
+          <li><a href="comingsoonE.html">Cinema</a></li>
+          <li><a href="comingsoonE.html">Theater</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  
+  <footer><p style="background-color: #e1b571; height: 30px; text-align: center;">DKD ART CLUB ©2024</p></footer>
+  <script>
+   const header = document.querySelector("header");
+    const hamburgerBtn = document.querySelector("#hamburger-btn");
+    const closeMenuBtn = document.querySelector("#close-menu-btn");
+
+    hamburgerBtn.addEventListener("click", () => header.classList.toggle("show-mobile-menu"));
+    closeMenuBtn.addEventListener("click", () => hamburgerBtn.click());
+    </script>
+</body>
+</html>

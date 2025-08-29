@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html >
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DKD Art Club</title>
+  <link rel="stylesheet" href="loginK.css">
+  <!-- Google Icons Link -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0">
+
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="kurdish.html"> <img id="q" src="images/ddk.png" alt="DKD Logo" height="100px">
+      </a>
+
+      <ul class="menu-links">
+        <li><a href="kurdish.html">سەرەکی</a></li>
+        <li><a href="babat.html">بابەت</a></li>
+        <li class="language-item">
+          <a href="loginE.html">
+            <span class="material-symbols-outlined">language</span>
+            ئینگلیزی
+          </a>
+        </li>
+        <li><a href="loginK.html">تۆمارکردن</a></li>
+        <li class="join-btn"><a href="contactK.html">پەیوەندی بکە</a></li>
+        <span id="close-menu-btn" class="material-symbols-outlined">داخستن</span>
+      </ul>
+      <span id="hamburger-btn" class="material-symbols-outlined">مینو</span>
+    </nav>
+  </header>
+
+  <section class="hero-section">
+    
+
+  <div class="wrapper">
+      <span class="bg-animate"></span>
+      <span class="bg-animate2"></span>
+
+      <div class="form-box login">
+      <h2 class="animation" style="--i:0; --d:21;">چوونە ژوورەوە</h2>
+      <form action="#">
+          <div class="input-box animation" style="--i:1; --d:22;">
+              <input type="text" required>
+              <label>ناوی بەکارهێنەر</label>
+              <i class="ri-user-5-fill"></i>
+          </div>
+          <div class="input-box animation" style="--i:2; --d:23;">
+              <input type="password" required>
+              <label>وشەی نهێنی</label>
+              <i class="ri-lock-fill"></i>
+          </div>
+          <button type="submit" class="btn animation" style="--i:3; --d:24;">چوونە ژوورەوە</button>
+          <div class="logreg-link animation" style="--i:4; --d:25;">
+              <p>هەژمارت نییە؟ <a href="#" class="register-link">خۆت تۆماربکە</a></p>
+          </div>
+      </form> 
+  </div>
+  <div class="info-text login" >
+      <h2 class="animation" style="--i:0; --d:20;">دووبارە بەخێربێیتەوە</h2>
+      <p class="animation" style="--i:1; --d:21;">چوونە ژورەوە بۆ یانەی هونەری  بۆ بینینی زیاتری بوارە جیاوازەکانی هونەر هەژمارەکەت تۆمار بکە
+      </p>
+  </div>
+  <div class="form-box register">
+      <h2 class="animation" style="--i:17;">خۆت تۆماربکە</h2>
+      <form action="#">
+          <div class="input-box animation" style="--i:18; --d:1;">
+              <input type="text" required>
+              <label>ناوی بەکارهێنەر</label>
+              <i class="ri-user-5-fill"></i>
+          </div>
+          <div class="input-box animation" style="--i:19; --d:2;">
+              <input type="text" required>
+              <label>ئیمەیڵ</label>
+              <i class="ri-mail-fill"></i>
+          </div>
+          <div class="input-box animation" style="--i:20; --d:3;">
+              <input type="password" required>
+              <label>وشەی نهێنی</label>
+              <i class="ri-lock-fill"></i>
+          </div>
+          <button type="submit" class="btn animation" style="--i:21; --d:4;">خۆت تۆماربکە</button>
+          <div class="logreg-link animation" style="--i:22; --d:5;">
+              <p>هەژمارت هەیە؟<a href="#" class="Login-link">چوونە ژوورەوە</a></p>
+          </div>
+      </form> 
+  </div>
+  <div class="info-text register">
+      <h2 class="animation" style="--i:17; --d:0;">خۆت تۆماربکە</h2>
+      <p class="animation" style="--i:18; --d:1;">دروستکردنی هەژمار بۆ یانەی هونەری، بۆ بینینی زیاتری بوارە جیاوازەکانی هونەر هەژمارەکەت بناسێنە
+      </p>
+  </div>
+</section>
+
+<script>
+  const header = document.querySelector("header");
+  const hamburgerBtn = document.querySelector("#hamburger-btn");
+  const closeMenuBtn = document.querySelector("#close-menu-btn");
+
+  // Toggle mobile menu on hamburger button click
+  hamburgerBtn.addEventListener("click", () => header.classList.toggle("show-mobile-menu"));
+
+  // Close mobile menu on close button click
+  closeMenuBtn.addEventListener("click", () => hamburgerBtn.click());
+  const wrapper = document.querySelector('.wrapper');
+const registerLink = document.querySelector('.register-link');
+const loginLink = document.querySelector('.Login-link');
+
+registerLink.onclick = () => {
+  wrapper.classList.add('active')
+}
+loginLink.onclick = () => {
+  wrapper.classList.remove('active')
+}
+</script>
+</body>
+</html>

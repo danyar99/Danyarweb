@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html >
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DKD Art Club</title>
+  <link rel="stylesheet" href="csE.css">
+  <!-- Google Icons Link -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0">
+
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+  <header>
+    <nav class="navbarr">
+        <nav class="navbar">
+      
+          <a href="engilsh.html"> <img id="q" src="images/ddk.png" alt="DKD Logo" height="100px">
+          </a>
+          
+          <ul class="menu-links">
+            <li><a href="engilsh.html">Home</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li class="language-item">
+              <a href="kurdish.html">
+                <span class="material-symbols-outlined">language</span>
+                Kurdish
+              </a>
+            </li>
+            <li><a href="loginE.html">Sign In</a></li>
+            <li class="join-btn"><a href="contactE.html">Contact Us</a></li>
+            <span id="close-menu-btn" class="material-symbols-outlined">close</span>
+          </ul>
+          <span id="hamburger-btn" class="material-symbols-outlined">menu</span>
+        </nav>
+  </header>
+
+  <section class="loudd">
+    <img class="loud" src="images/loading.gif" alt="Fiverr Logo" height="100px">
+    <p class="coming">coming soon...</p>
+  
+  </section>
+
+
+  
+  <script>
+    const header = document.querySelector("header");
+    const hamburgerBtn = document.querySelector("#hamburger-btn");
+    const closeMenuBtn = document.querySelector("#close-menu-btn");
+
+    hamburgerBtn.addEventListener("click", () => header.classList.toggle("show-mobile-menu"));
+    closeMenuBtn.addEventListener("click", () => hamburgerBtn.click());
+  </script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DKD Art Club</title>
+  <link rel="stylesheet" href="loginE.css">
+
+  <!-- Google Icons Link -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0">
+
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="engilsh.html"> <img id="q" src="images/ddk.png" alt="DKD Logo" height="100px">
+      </a>
+
+      <ul class="menu-links">
+        <li><a href="engilsh.html">Home</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li class="language-item">
+          <a href="loginK.html">
+            <span class="material-symbols-outlined">language</span>
+            Kurdish
+          </a>
+        </li>
+        <li><a href="#">Sign In</a></li>
+        <li class="join-btn"><a href="contactE.html">Contact Us</a></li>
+        <span id="close-menu-btn" class="material-symbols-outlined">close</span>
+      </ul>
+      <span id="hamburger-btn" class="material-symbols-outlined">menu</span>
+    </nav>
+  </header>
+
+  <section class="hero-section">
+    
+
+    <div class="wrapper">
+        <span class="bg-animate"></span>
+        <span class="bg-animate2"></span>
+
+        <div class="form-box login">
+        <h2 class="animation" style="--i:0; --d:21;">Login</h2>
+        <form action="#">
+            <div class="input-box animation" style="--i:1; --d:22;">
+                <input type="text" required>
+                <label>Username</label>
+                <i class="ri-user-5-fill"></i>
+            </div>
+            <div class="input-box animation" style="--i:2; --d:23;">
+                <input type="password" required>
+                <label>Password</label>
+                <i class="ri-lock-fill"></i>
+            </div>
+            <button type="submit" class="btn animation" style="--i:3; --d:24;">Login</button>
+            <div class="logreg-link animation" style="--i:4; --d:25;">
+                <p>Don't have an account? <a href="#" class="register-link">Sign Up</a></p>
+            </div>
+        </form> 
+    </div>
+    <div class="info-text login" >
+        <h2 class="animation" style="--i:0; --d:20;">Welcome Back!</h2>
+        <p class="animation" style="--i:1; --d:21;">Login to the Art Club Register your account to see more of different areas of the arts
+        </p>
+    </div>
+    <div class="form-box register">
+        <h2 class="animation" style="--i:17;">Sign Up</h2>
+        <form action="#">
+            <div class="input-box animation" style="--i:18; --d:1;">
+                <input type="text" required>
+                <label>Username</label>
+                <i class="ri-user-5-fill"></i>
+            </div>
+            <div class="input-box animation" style="--i:19; --d:2;">
+                <input type="text" required>
+                <label>Email</label>
+                <i class="ri-mail-fill"></i>
+            </div>
+            <div class="input-box animation" style="--i:20; --d:3;">
+                <input type="password" required>
+                <label>Password</label>
+                <i class="ri-lock-fill"></i>
+            </div>
+            <button type="submit" class="btn animation" style="--i:21; --d:4;">Sign Up</button>
+            <div class="logreg-link animation" style="--i:22; --d:5;">
+                <p>Already have an account? <a href="#" class="Login-link">Login</a></p>
+            </div>
+        </form> 
+    </div>
+    <div class="info-text register">
+        <h2 class="animation" style="--i:17; --d:0;">Welcome Back!</h2>
+        <p class="animation" style="--i:18; --d:1;">Create an account for Art Club, introduce your account to see more of different fields of art
+        </p>
+    </div>
+  </section>
+  
+  <script>
+    const header = document.querySelector("header");
+    const hamburgerBtn = document.querySelector("#hamburger-btn");
+    const closeMenuBtn = document.querySelector("#close-menu-btn");
+
+    // Toggle mobile menu on hamburger button click
+    hamburgerBtn.addEventListener("click", () => header.classList.toggle("show-mobile-menu"));
+
+    // Close mobile menu on close button click
+    closeMenuBtn.addEventListener("click", () => hamburgerBtn.click());
+    const wrapper = document.querySelector('.wrapper');
+const registerLink = document.querySelector('.register-link');
+const loginLink = document.querySelector('.Login-link');
+
+registerLink.onclick = () => {
+    wrapper.classList.add('active')
+}
+loginLink.onclick = () => {
+    wrapper.classList.remove('active')
+}
+  </script>
+  
+</body>
+</html>
